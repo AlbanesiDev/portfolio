@@ -1,0 +1,146 @@
+@import 'tailwindcss';
+
+/* Light Mode */
+@theme {
+  --color-text-base: #101010;
+  --color-text-base-alpha: #101010cc;
+  --color-text-muted: #888888aa;
+  --color-text-muted-light: #88888877;
+  --color-text-highlight: #101010;
+  --color-text-inverse: #ffffffcc;
+  --color-border-base: #888888aa;
+  --color-border-muted: #88888877;
+  --color-bg-overlay: #ffffffa0;
+  --color-bg-overlay-blend: #ffffffdd;
+  --color-bg-overlay-dark: #ffffff15;
+  --color-bg-hover: #000000;
+  --color-bg-hover-inverse: #ffffff;
+}
+
+/* Dark Mode - Default  */
+[data-theme='dark'] {
+  --color-text-base: #ffffffdc;
+  --color-text-base-alpha: #ffffff;
+  --color-text-muted: #c7c7c7cc;
+  --color-text-muted-light: #ffffff77;
+  --color-text-highlight: #ffffff;
+  --color-text-inverse: #101010;
+  --color-border-base: #ffffffcc;
+  --color-border-muted: #ffffff77;
+  --color-bg-overlay: #ffffff15;
+  --color-bg-overlay-blend: #ffffff15;
+  --color-bg-overlay-dark: #ffffff15;
+  --color-bg-hover: #ffffff;
+  --color-bg-hover-inverse: #101010;
+}
+
+/* Utility Classes */
+.text-base {
+  color: var(--color-text-base);
+}
+
+.text-base-alpha {
+  color: var(--color-text-base-alpha);
+}
+
+.text-muted {
+  color: var(--color-text-muted);
+}
+
+.text-muted-light {
+  color: var(--color-text-muted-light);
+}
+
+.text-highlight {
+  color: var(--color-text-highlight);
+}
+
+.text-inverse {
+  color: var(--color-text-inverse);
+}
+
+.border-base {
+  border-color: var(--color-border-base);
+}
+
+.border-muted {
+  border-color: var(--color-border-muted);
+}
+
+.bg-overlay {
+  background-color: var(--color-bg-overlay);
+}
+
+.bg-overlay-blend {
+  background-color: var(--color-bg-overlay-blend);
+}
+
+.bg-overlay-dark {
+  background-color: var(--color-bg-overlay-dark);
+}
+
+.bg-hover {
+  background-color: var(--color-bg-hover);
+}
+
+.bg-hover-inverse {
+  background-color: var(--color-bg-hover-inverse);
+}
+
+.hover\:bg-hover:hover {
+  background-color: var(--color-bg-hover);
+}
+
+.hover\:text-inverse:hover {
+  color: var(--color-text-inverse);
+}
+
+.bg-border-base {
+  background-color: var(--color-border-base);
+}
+
+* {
+  cursor: none !important;
+}
+
+/* Chrome / Safari / Edge */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Firefox */
+html {
+  scrollbar-width: none;
+}
+
+/* IE / old Edge */
+body {
+  -ms-overflow-style: none;
+}
+
+:root {
+  font-family: Montserrat;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark light;
+  color: var(--color-text-base);
+  background-color: black;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+.cursive {
+  font-family: 'Cormorant Upright', serif;
+}
